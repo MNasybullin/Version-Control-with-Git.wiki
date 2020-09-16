@@ -90,3 +90,13 @@
 
 ***
 
+**Изменение предыдущего коммита**
+
+Пример: Создали файл fileA.txt с текстом "mistake". Сделали **git add fileA.txt** **git commit -m "add fileA.txt with mistake". Далее очистили содержимое файла fileA.txt "". Чтобы изменить предыдущий коммит на надо : **git add fileA.txt** **git commit --amend -m  "add fileA.txt"**. Теперь предыдущий коммит изменен.
+
+
+***
+
+**Выполнение squash merge**
+
+**git checkout -b feature2** создаем файл fileA.txt "feature 2 wip" **git add fileA.txt ||| git commit -m "add feature 2 wip"** Далее изменяем содержимое файла на "feature 2" **git add fileA.txt ||| git commit -m "add feature 2"**  Выполняем сквош слияние **git checkout master**   **git merge --squash feature2**   **git commit** Откроется редактор , в нем указываем сообщение фиксации "add feature 2" сохраняем файл. Squash merge выполнен. можно удалить feature2 ветку.
