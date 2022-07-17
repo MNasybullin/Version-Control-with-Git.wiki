@@ -9,6 +9,8 @@
 
 **git add** - Добавить контент.
 
+**git reset** - Отменяет выполнение команды `git add` 
+
 **git commit** - Зафиксировать контент.
 
 **git log** - Просмотреть историю коммитов. (git log --oneline) (git log --oneline --graph) (git log --oneline --graph --all)
