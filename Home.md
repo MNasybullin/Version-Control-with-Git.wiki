@@ -1,5 +1,6 @@
 ## Welcome to the Version-Control-with-Git wiki!
 
+! Параметры с маленьком буквы (-d, -a и тд) обычное действие. Если написать их с большой буквы, то говорим сделать это действие принудительно.
 
 **git init** - Инициализация пустого локального репозитория.
 
@@ -12,6 +13,8 @@
 **git reset** - Отменяет выполнение команды `git add` 
 
 **git commit** - Зафиксировать контент.
+
+**git commit -a** - Здесь -a это (git add *)
 
 **git log** - Просмотреть историю коммитов. (git log --oneline) (git log --oneline --graph) (git log --oneline --graph --all)
 
@@ -53,7 +56,7 @@
 
 **git checkout HEAD~** - Посмотреть первый коммит в ветке
 
-**git branch -D featureX** - Удалить ветку featureX
+**git branch -d featureX** - Удалить ветку featureX. Если -D то принудительно.
 
 Если хотите вернуть удаленную ветку с коммитами : **git checkout -b featureX d0033d4** - где d0033d4 это SHA-1 коммита. Посмотреть его можно командой **git reflog***
 
